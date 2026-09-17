@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Invitación a la quinceañera de Valentina Rebolledo — Gala de Invierno">
+  <meta name="theme-color" content="#0a3d2e">
+  <title>Valentina Rebolledo · XV Años · Gala de Invierno</title>
+
+  <!-- Tipografías elegantes estilo Bridgerton -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&display=swap" rel="stylesheet">
+
+
+  <!-- CSS principal -->
+  <link rel="stylesheet" href="./CSS/style.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       CONTENEDOR PRINCIPAL DE LA APLICACIÓN
+       ═══════════════════════════════════════════════════════════ -->
+  <div id="app">
+
+    <!-- INTRO VIDEO CINEMATOGRÁFICA -->
+    <div id="intro-video" class="intro-video">
+      <div class="intro-video__container">
+        <video id="intro-video-element" autoplay muted playsinline>
+          <source src="./Videos/INTRO.mp4" type="video/mp4">
+          <!-- Si no hay video, se muestra el overlay con texto -->
+        </video>  
+        <div class="intro-video__overlay"></div>
+        <div class="intro-video__title">
+          Valentina Rebolledo
+          <span>XV Años · Gala de Invierno</span>
+        </div>
+        <button class="intro-video__skip" id="skip-intro">Omitir intro</button>
+      </div>
+    </div>
+
+    <!-- Flores decorativas flotantes -->
+    <div id="floral-particles" class="floral-particles" aria-hidden="true"></div>
+
+    <!-- Fondo del salón de baile -->
+    <div id="global-ballroom-bg" class="global-ballroom-bg">
+      <div class="global-ballroom-bg__architecture" aria-hidden="true"></div>
+    </div>
+
+    <!-- Marco decorativo floral -->
+    <div class="frame-decoration" aria-hidden="true">
+      <svg viewBox="0 0 100 100" preserveAspectRatio="none">
+        <path d="M0,0 Q10,8 0,16 Q12,22 0,30 Q8,38 0,46" fill="none" stroke="#1a6b52" stroke-width="0.15" opacity="0.5"/>
+        <path d="M100,0 Q90,8 100,16 Q88,22 100,30 Q92,38 100,46" fill="none" stroke="#1a6b52" stroke-width="0.15" opacity="0.5"/>
+        <circle cx="4" cy="6" r="1.2" fill="#c9a227" opacity="0.45"/>
+        <circle cx="96" cy="6" r="1.2" fill="#c9a227" opacity="0.45"/>
+        <circle cx="4" cy="94" r="1.5" fill="#2d8a6a" opacity="0.4"/>
+        <circle cx="96" cy="94" r="1.5" fill="#2d8a6a" opacity="0.4"/>
+        <rect x="1.5" y="1.5" width="97" height="97" fill="none" stroke="#c9a227" stroke-width="0.12" opacity="0.35" rx="0.5"/>
+        <path d="M0,100 Q15,88 0,76 Q18,64 0,52" fill="none" stroke="#1a6b52" stroke-width="0.12" opacity="0.4"/>
+        <path d="M100,100 Q85,88 100,76 Q82,64 100,52" fill="none" stroke="#1a6b52" stroke-width="0.12" opacity="0.4"/>
+      </svg>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         SECCIÓN 1: PANTALLA DEL SOBRE CERRADO
+         ═══════════════════════════════════════════════════════════ -->
+    <section id="envelope-screen" class="envelope-screen" aria-label="Sobre de invitación">
+
+      <div class="envelope-screen__ballroom" aria-hidden="true"></div>
+
+      <!-- Candelabro de cristal -->
+      <svg class="envelope-screen__chandelier" viewBox="0 0 200 120" aria-hidden="true">
+        <defs>
+          <radialGradient id="chandelier-glow" cx="50%" cy="30%" r="60%">
+            <stop offset="0%" stop-color="#fff8e7" stop-opacity="0.9"/>
+            <stop offset="100%" stop-color="#c9a227" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <ellipse cx="100" cy="25" rx="70" ry="18" fill="url(#chandelier-glow)"/>
+        <line x1="100" y1="0" x2="100" y2="15" stroke="#c9a227" stroke-width="2"/>
+        <path d="M60,15 Q100,32 140,15" fill="none" stroke="#e8c547" stroke-width="1.5"/>
+        <path d="M50,20 Q100,42 150,20" fill="none" stroke="#c9a227" stroke-width="1"/>
+        <circle cx="70" cy="26" r="3" fill="#fff8e7" opacity="0.9"/>
+        <circle cx="100" cy="30" r="4" fill="#fff8e7"/>
+        <circle cx="130" cy="26" r="3" fill="#fff8e7" opacity="0.9"/>
+        <circle cx="85" cy="36" r="2" fill="#e8c547"/>
+        <circle cx="115" cy="36" r="2" fill="#e8c547"/>
+        <circle cx="50" cy="22" r="2" fill="#fff8e7" opacity="0.6"/>
+        <circle cx="150" cy="22" r="2" fill="#fff8e7" opacity="0.6"/>
+      </svg>
+
+      <!-- Sobre interactivo con sello de cera -->
+      <div id="envelope-wrapper" class="envelope-wrapper" role="button" tabindex="0" aria-label="Abrir invitación">
+        <div class="envelope-body"></div>
+        <div class="envelope-flap"></div>
+        <button id="wax-seal" class="wax-seal" aria-label="Sello de cera con número 15">
+          <span>15</span>
+        </button>
+        <p class="envelope-hint">✦ Toca para abrir ✦</p>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         SECCIÓN 2: INVITACIÓN PRINCIPAL
+         ═══════════════════════════════════════════════════════════ -->
+    <main id="main-invitation" class="main-invitation" aria-label="Invitación principal">
+
+      <article class="invitation-card">
+        <div class="invitation-card__ballroom-bg" aria-hidden="true"></div>
+
+        <div class="invitation-card__content">
+
+          <div class="cameo" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 2c-2 0-4 1.5-4 4 0 2 1.5 3 2 4.5-.5.5-1 1-1.5 1.5-.5.5-1 1.5-1 2.5 0 2 2 3.5 4.5 3.5s4.5-1.5 4.5-3.5c0-1-.5-2-1-2.5-.5-.5-1-1-1.5-1.5.5-1.5 2-2.5 2-4.5 0-2.5-2-4-4-4z"/>
+            </svg>
+          </div>
+
+          <h1 id="guest-name" class="invitation-name">Valentina Rebolledo</h1>
+          <p id="guest-age" class="invitation-age">15 AÑOS</p>
+
+          <p id="guest-message" class="invitation-message">
+            Una noche brillante te espera… no dejes de hacer parte de este momento inolvidable.
+          </p>
+
+          <div class="invitation-datetime">
+            <div class="datetime-day">
+              <span id="event-day" class="day-number">30</span>
+              <span id="event-month" class="day-month">ENERO</span>
+            </div>
+            <div class="datetime-divider" aria-hidden="true"></div>
+            <div class="datetime-time">
+              <span id="event-weekday" class="weekday">SÁBADO</span>
+              <span id="event-time" class="hour">7:00 P.M</span>
+            </div>
+          </div>
+
+          <p class="buttons-hint">✦ Click en los botones ✦</p>
+
+          <nav class="nav-buttons" aria-label="Opciones de la invitación">
+            <button class="nav-btn" data-panel="rsvp" aria-label="Confirmar presencia">
+              <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <span>Confirmar Presencia</span>
+            </button>
+
+            <button class="nav-btn" data-panel="location" aria-label="Local de la fiesta">
+              <svg viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9v.01"/><path d="M9 12v.01"/><path d="M9 15v.01"/><path d="M9 18v.01"/></svg>
+              <span>Local de la Fiesta</span>
+            </button>
+
+            <button class="nav-btn" data-panel="dress-code" aria-label="Código de vestimenta">
+              <svg viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"/><circle cx="15" cy="7" r="3"/><path d="M6 21v-2a4 4 0 0 1 4-4h0"/><path d="M14 21v-2a4 4 0 0 1 4-4h0"/><path d="M12 14l-2 7"/><path d="M12 14l2 7"/></svg>
+              <span>Código de Vestimenta</span>
+            </button>
+
+            <button class="nav-btn" data-panel="gifts" aria-label="Sugerencias de regalo">
+              <svg viewBox="0 0 24 24"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
+              <span>Sugerencias de Regalo</span>
+            </button>
+
+            <button class="nav-btn" data-panel="party-site" aria-label="Sitio de la fiesta">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              <span>Sitio de la Fiesta</span>
+            </button>
+          </nav>
+        </div>
+      </article>
+    </main>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         OVERLAY DE PANELES MODALES
+         ═══════════════════════════════════════════════════════════ -->
+    <div id="panel-overlay" class="panel-overlay" role="dialog" aria-modal="true" aria-hidden="true">
+      <div id="panel-container"></div>
+    </div>
+
+  </div><!-- /#app -->
+
+  <!-- ═══════════════════════════════════════════════════════════
+       SCRIPTS
+       ═══════════════════════════════════════════════════════════ -->
+  <!-- EmailJS (se carga antes para que esté disponible) -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  
+  <!-- Datos -->
+  <script src="js/data.js"></script>
+  
+  <!-- Lógica principal -->
+  <script src="js/app.js"></script>
+
+  <!-- SweetAlert2 -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</body>
+</html>
