@@ -255,7 +255,7 @@ document.addEventListener('DOMContentLoaded', function() {
         }
         if (btn) btn.textContent = '✅ Enviado';
         
-        alert(`¡Gracias ${name}! Tu confirmación ha sido enviada exitosamente. 💚\n\nTe esperamos en la Gala de Invierno. ✨`);
+        alert(`¡Gracias ${name}! Tu confirmación ha sido enviada exitosamente. 💚\n\nTe esperamos en este evento especial. ✨`);
         
         form.reset();
         
@@ -359,6 +359,6 @@ document.addEventListener('DOMContentLoaded', function() {
     envelopeScreen.style.display = 'flex';
   }
 
-  console.log('✨ Invitación Valentina — Gala de Invierno cargada correctamente.');
+  console.log('✨ Invitación Valentina —  cargada correctamente.');
   console.log('📧 EmailJS configurado para envío de confirmaciones.');
 });

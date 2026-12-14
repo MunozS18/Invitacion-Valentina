@@ -50,7 +50,7 @@ const panelData = {
   'dress-code': {
     title: 'Código de Vestimenta',
     content: `
-      <p class="panel-text">Una gala de invierno exige elegancia y sofisticación. Inspírate en los tonos de la noche.
+      <p class="panel-text">Inspírate en los tonos de la noche.
       </p> <p class="panel-text">Colores no permitidos:</p>
       <div class="dress-code-visual">
         <div class="dress-swatch dress-swatch--emerald" title="Esmeralda"></div>
@@ -78,19 +78,7 @@ const panelData = {
     `
   },
   'party-site': {
-    title: 'Sitio de la Fiesta',
-    content: `
-      <p class="panel-text">Explora nuestro sitio web oficial para más detalles y sorpresas.</p>
-      <ul class="panel-list">
-        <li>Fotos y recuerdos de la celebración</li>
-        <li>Playlist de la gala</li>
-        <li>Mensajes y dedicatorias</li>
-        <li>Galería de momentos especiales</li>
-      </ul>
-      <button class="panel-action-btn" onclick="window.open('https://valentinaxv.com','_blank')">
-        Visitar sitio oficial
-      </button>
-    `
+    
   }
   
 };
