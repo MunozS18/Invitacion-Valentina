@@ -8,7 +8,7 @@ const panelData = {
   'rsvp': {
     title: 'Confirma tu presencia',
     content: `
-      <p class="panel-text">Acompáñanos en esta noche tan especial. Confirma tu asistencia antes del 20 de enero.</p>
+      <p class="panel-text">Acompáñanos en esta noche tan especial. Confirma tu asistencia antes del 16 de enero.</p>
       <form class="rsvp-form" id="rsvp-form">
         <label for="rsvp-name">Nombre completo</label>
         <input type="text" id="rsvp-name" placeholder="Tu nombre" required>
