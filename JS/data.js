@@ -13,9 +13,20 @@ const panelData = {
         <label for="rsvp-name">Nombre completo</label>
         <input type="text" id="rsvp-name" placeholder="Tu nombre" required>
 
+        <label for="rsvp-guests">Número de acompañantes. Máx 4</label>
+        <select id="rsvp-guests">
+          <option value="1">1 persona</option>
+          <option value="2">2 personas</option>
+          <option value="3">3 personas</option>
+          <option value="4">4 personas</option>
+         
+        </select>
+
         <label for="rsvp-message">Mensaje (opcional)</label>
         <textarea id="rsvp-message" rows="2" placeholder="Déjanos un mensaje..."></textarea>
         
+
+        <label for="rsvp-notes">Invitación válida únicamente para el número de personas asignadas</label>
         <button type="submit" class="panel-action-btn" id="rsvp-submit-btn">
           💌 Enviar confirmación
         </button>
@@ -26,7 +37,7 @@ const panelData = {
   'location': {
     title: 'Local de la Fiesta',
     content: `
-      <p class="panel-text">El evento se llevará a cabo en el Club de Suboficiales.</p>
+      <p class="panel-text">El evento se llevará a cabo en el Club de Suboficiales. (Salón Antares 1)</p>
       <div class="location-map">
         <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d778.5436650651255!2d-75.51482223297664!3d10.452174018464808!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8ef62545650955c1%3A0xf82cfbd931505b17!2sClub%20Naval%20de%20Suboficiales!5e0!3m2!1ses!2sco!4v1786597039696!5m2!1ses!2sco" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
       </div>
@@ -44,27 +55,26 @@ const panelData = {
       <div class="dress-code-visual">
         <div class="dress-swatch dress-swatch--emerald" title="Esmeralda"></div>
         <div class="dress-swatch dress-swatch--gold" title="Oro"></div>
-        <div class="dress-swatch dress-swatch--cream" title="Crema"></div>
+        
       </div>
       <ul class="panel-list">
-        <li><strong>Caballeros:</strong> Esmoquin o traje oscuro con corbata o pajarita</li>
-        <li><strong>Damas:</strong> Vestido de gala largo o cocktail</li>
-        <li><strong>Colores sugeridos:</strong> Esmeralda, oro, plata, marfil, burdeos</li>
-        <li>Zapatos de vestir, brillo y accesorios elegantes</li>
+        <li><strong>Caballeros:</strong> Traje de etiqueta</li>
+        <li><strong>Damas:</strong> Vestido de gala</li>
+      
       </ul>
-      <button class="panel-action-btn" onclick="alert('¡Nos vemos en la gala! ✨')">Ver inspiración</button>
+     
 
     `
   },
   'gifts': {
     title: 'Sugerencias de Regalo',
     content: `
-      <p class="panel-text">Tu presencia es el mejor regalo, pero si deseas obsequiarnos algo, aquí tienes algunas ideas.</p>
+      <p class="panel-text">Una noche, mil recuerdos y muchos sueños por cumplir. Los detalles serán recibidos como:</p>
       <ul class="panel-list">
         <li>Lluvia de sobres</li>
         
       </ul>
-      <button class="panel-action-btn panel-action-btn--gold" onclick="alert('¡Gracias por tu generosidad! 💚')">Ver lista de deseos</button>
+    
     `
   },
   'party-site': {

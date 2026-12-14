@@ -1,10 +1,11 @@
 ﻿/* ============================================================
    INVITACIÓN VALENTINA — Estilos globales
-   Tema: Gala de Invierno · Bridgerton · Esmeralda & Oro
+   Tema: Gala de Invierno · Bridgerton · Esmeralda & Oro adebb3
    ============================================================ */
 
 /* --- Variables de diseño --- */
 :root {
+  --emerald-diamond: #adebb3;
   --emerald-deep:    #0a3d2e;
   --emerald:         #1a6b52;
   --emerald-light:   #2d8a6a;
@@ -53,6 +54,34 @@ button {
   cursor: pointer;
   border: none;
   background: none;
+}
+
+.music-toggle {
+  position: fixed;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  z-index: 210;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.7rem 1rem;
+  border: 1px solid var(--gold);
+  border-radius: 999px;
+  background: rgba(10, 61, 46, 0.92);
+  color: var(--gold-shimmer);
+  box-shadow: var(--shadow-gold);
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+}
+
+.music-toggle:hover {
+  background: var(--emerald);
+}
+
+.music-toggle:focus-visible {
+  outline: 2px solid var(--gold-light);
+  outline-offset: 3px;
 }
 
 img {
@@ -207,7 +236,7 @@ img {
   background:
     radial-gradient(ellipse 80% 60% at 50% 30%, rgba(201, 162, 39, 0.12) 0%, transparent 60%),
     radial-gradient(ellipse 100% 80% at 50% 100%, rgba(26, 107, 82, 0.3) 0%, transparent 70%),
-    linear-gradient(180deg, #0a2018 0%, #143d30 50%, #0d2a22 100%);
+    linear-gradient(180deg, #0a2018 0%, #adebb3 50%, #0d2a22 100%);
   opacity: 0.6;
 }
 
@@ -794,9 +823,8 @@ img {
   box-shadow: var(--shadow-gold);
 }
 
-.dress-swatch--emerald { background: var(--emerald-deep); }
+.dress-swatch--emerald { background: var(--emerald-diamond); }
 .dress-swatch--gold    { background: var(--gold); }
-.dress-swatch--cream   { background: var(--cream); }
 
 /* ============================================================
    RESPONSIVE
